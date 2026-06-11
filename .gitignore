@@ -1,0 +1,22 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# ReShade runtime (ne pas inclure les DLLs ReShade)
+*.dll
+dxgi.dll
+d3d11.dll
+d3d12.dll
+opengl32.dll
+ReShade.ini
+ReShade64.log
+
+# Archives
+*.zip
+*.rar
+*.7z
